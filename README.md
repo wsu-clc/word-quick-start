@@ -13,6 +13,6 @@
 | **Styles and Themes / Estilos y temas** | [Watch (EN)](https://youtu.be/Joi75XL-YiE) | [Ver (ES)](https://youtu.be/jnBsKoQPiSo) | *No file / Sin archivo* |
 | **Creating and Formatting Tables / Creación y formato de tablas** | [Watch (EN)](https://youtu.be/mVgUQNSExes) | [Ver (ES)](https://youtu.be/hrZAo1-Ku2o) | *No file / Sin archivo* |
 | **Templates / Plantillas** | [Watch (EN)](https://youtu.be/2qWqDECKics) | [Ver (ES)]() | *No file / Sin archivo* |
-| **Text Boxes / Cuadros de texto** | [Watch (EN)]() | [Ver (ES)](https://youtu.be/xapN3EbWGlQ) | *No file / Sin archivo* |
+| **Text Boxes / Cuadros de texto** | [Watch (EN)](https://youtu.be/y5-_xUlj5zY) | [Ver (ES)](https://youtu.be/xapN3EbWGlQ) | *No file / Sin archivo* |
 | **Inserting Images, Shapes, and Icons / Insertar imágenes, formas e íconos** | [Watch (EN)](https://youtu.be/jSayJcqriOo) | [Ver (ES)](https://youtu.be/gDaM9HmX2pw) | [Download / Descargar .jpg](https://raw.githubusercontent.com/wsu-clc/images-shapes-and-icons-word-2024.jpg) |
 | **Saving and Printing / Guardar e imprimir** | [Watch (EN)](https://youtu.be/I5K0qGD8QXU) | *Version en español no disponible* | [Download / Descargar .docx](https://raw.githubusercontent.com/wsu-clc/saving-and-printing-word-2024.docx) |
