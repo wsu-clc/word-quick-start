@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- |
 | **Introduction to Microsoft Word / Introducción a Microsoft Word** | [Watch (EN)](https://youtu.be/39sytCFR69E) | [Ver (ES)](https://youtu.be/VQ_6jlxbYak) | *No file / Sin archivo* |
 | **Keyboard Shortcuts / Atajos de teclado** | [Watch (EN)](https://youtu.be/1byx5NSvokQ) | [Ver (ES)](https://youtu.be/11YTcBiRZtM) | [Download / Descargar .docx](https://raw.githubusercontent.com/wsu-clc/word-quick-start/main/keyboard-shortcuts-word-2024.docx) |
-| **Document Formatting / Formato de documentos** | [Watch (EN)](https://youtu.be/TZ1M9p0Ll58) | [Ver (ES)](https://youtu.be/TT1qzYEoQuc) | [Download / Descargar .docx](https://raw.githubusercontent.com/wsu-clc/word-quick-start/main/keyboard-shortcuts-word-2024.docx) |
+| **Document Formatting / Formato de documentos** | [Watch (EN)](https://youtu.be/TZ1M9p0Ll58) | [Ver (ES)](https://youtu.be/TT1qzYEoQuc) | [Download / Descargar .docx](https://raw.githubusercontent.com/wsu-clc/word-quick-start/main/document-formatting-word-2024.docx) |
 | **Spelling and Grammar Checker and the Help Tool / El corrector ortográfico y gramatical y la herramienta de ayuda** | [Watch (EN)](https://youtu.be/VIndMLDLKl4) | [Ver (ES)](https://youtu.be/fsm3HANpEzM) | [Download / Descargar .docx](https://raw.githubusercontent.com/wsu-clc/word-quick-start/main/spelling-and-grammar-checker-and-the-help-tool-word-2024.docx) |
 | **Styles and Themes / Estilos y temas** | [Watch (EN)](https://youtu.be/Joi75XL-YiE) | [Ver (ES)](https://youtu.be/jnBsKoQPiSo) | *No file / Sin archivo* |
 | **Creating and Formatting Tables / Creación y formato de tablas** | [Watch (EN)](https://youtu.be/mVgUQNSExes) | [Ver (ES)](https://youtu.be/hrZAo1-Ku2o) | *No file / Sin archivo* |
