@@ -1,6 +1,6 @@
 # Word Quick Start Course Files
 
-[📦 **Download All Course Files (.ZIP)**](https://github.com/wsu-clc/word-quick-start/archive/refs/heads/main.zip)
+[📦 **Download All Course Files / Descargar todos los archivos del curso (.ZIP)**](https://github.com/wsu-clc/word-quick-start/archive/refs/heads/main.zip)
 
 ---
 
